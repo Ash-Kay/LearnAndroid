@@ -18,6 +18,9 @@
         android:theme="@style/Theme.LearnAndroid"
         tools:targetApi="31">
         <activity
+            android:name=".viewmodel.AshViewModelTestActivity"
+            android:exported="false" />
+        <activity
             android:name=".flow.FlowPlaygroundActivity"
             android:exported="true" />
         <activity
