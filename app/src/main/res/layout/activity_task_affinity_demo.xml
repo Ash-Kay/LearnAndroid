@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E0F7FA"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🛒 Task Affinity Demo"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Real-world: Separate Browse &amp; Checkout Tasks"
+            android:textSize="13sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:textSize="13sp"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnOpenActivity1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏪 Browse Products (Default Affinity)"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnOpenActivity2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💳 Go to Checkout (Custom Affinity: io.ashkay.custom.task)"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnOpenActivity3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏦 Payment Gateway (Affinity: io.ashkay.another.task)"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnShowInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📊 Explain Task Affinity"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnFinish"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⬅ Back"
+            android:backgroundTint="#F44336" />
+
+    </LinearLayout>
+</ScrollView>
+

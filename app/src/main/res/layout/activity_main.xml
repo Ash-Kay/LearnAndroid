@@ -62,6 +62,13 @@
                 android:layout_height="wrap_content"
                 android:layout_margin="10dp"
                 android:text="Start Flow Playground" />
+
+            <Button
+                android:id="@+id/startLaunchModePlayground"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:text="Start Launch Modes Playground" />
         </LinearLayout>
 
     </ScrollView>

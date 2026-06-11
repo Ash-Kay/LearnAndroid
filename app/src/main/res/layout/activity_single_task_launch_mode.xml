@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E3F2FD"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏠 SingleTask Launch Mode"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Real-world: App Home / Browser Main Screen"
+            android:textSize="13sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:textSize="13sp"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnLaunchStandard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="→ Open Standard Activity (push to stack)"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnLaunchSingleTop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="→ Open SingleTop Activity"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnLaunchSelf"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔁 Re-launch Self (clears stack above)"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnTestClearTop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🧪 Guided Test: Clear Top Behavior"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnShowBackStack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📊 Show Back Stack Info"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnFinish"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⬅ Finish"
+            android:backgroundTint="#F44336" />
+
+    </LinearLayout>
+</ScrollView>
+
